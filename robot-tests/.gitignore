@@ -1,0 +1,26 @@
+# Robot Framework outputs
+log.html
+output.xml
+report.html
+
+# Screenshots
+selenium-screenshot-*.png
+
+# Debug files
+debug_*.robot
+inspect_*.robot
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

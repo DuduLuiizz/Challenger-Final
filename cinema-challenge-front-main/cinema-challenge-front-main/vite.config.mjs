@@ -10,8 +10,8 @@ export default defineConfig({
   build: {
     outDir: 'dist',
   },  server: {
-    port: 3002, // Frontend runs on 3002
-    strictPort: true, // Don't try other ports if 3002 is in use
+    port: 3000, // Frontend runs on 3000
+    strictPort: true, // Don't try other ports if 3000 is in use
     proxy: {
       '/api': {
         target: 'http://localhost:3000', // API runs on 3000
